@@ -1,0 +1,32 @@
+body
+{
+ margin:0 auto;
+ padding:0px;
+ text-align:center;
+ width:100%;
+ font-family: "Myriad Pro","Helvetica Neue",Helvetica,Arial,Sans-Serif;
+}
+#wrapper
+{
+ margin:30px auto;
+ padding:30px;
+ text-align:center;
+ width:995px;
+}
+#html_div input[type="file"]
+{
+ margin-top:5px;
+ width:250px;
+ height:35px;
+ padding:10px;
+}
+#html_div input[type="submit"]
+{
+ background-color:#585858;
+ width:250px;
+ height:35px;
+ border:none;
+ margin-top:5px;
+ color:white;
+ margin-left:-5px;
+}
