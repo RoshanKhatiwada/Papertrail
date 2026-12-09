@@ -1,51 +1,90 @@
-# Papertrail – Text to PDF
+# Papertrail – Text to PDF Converter
 
-A responsive PHP application that converts plain text files into printable PDF documents using FPDF. The redesigned editorial-style interface includes drag-and-drop upload, a text preview and direct PDF downloads.
+A modern, responsive web application that converts plain text files into PDF documents using PHP and the FPDF library. Papertrail features a clean, editorial-style interface inspired by traditional paper documents.
 
-## Live demo
+## Live Demo
 
-[Open Papertrail](https://roshan-khatiwada.site.je/Text_2_PDF/)
+**[Launch Papertrail](https://roshan-khatiwada.site.je/Text_2_PDF/)**
 
 ## Features
 
-- Select or drag and drop `.txt` files
-- Preview text and file details before conversion
-- Asynchronous conversion with clear feedback
-- Download or open the generated PDF
-- A4 portrait layout, automatic page breaks and page numbers
-- Server-side upload validation and temporary file processing
-- Responsive desktop and mobile layout
+- Modern, responsive user interface
+- Drag-and-drop text file upload
+- Text content preview
+- File name and size display
+- Asynchronous PDF generation
+- Instant PDF download
+- Automatic page numbering
+- Server-side file validation
+- Error handling and loading indicators
+- No permanent storage of uploaded files
 
-## Technologies
+## Technologies Used
 
-PHP, FPDF, HTML5, CSS3, JavaScript (Fetch, FormData and Blob APIs), Git and InfinityFree.
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Responsive design and styling |
+| JavaScript | Interactive controls and file previews |
+| PHP | Server-side file processing |
+| FPDF | PDF document generation |
+| Fetch API | Asynchronous communication |
+| InfinityFree | Web hosting |
 
-## Setup
+## Project Structure
 
-Place the existing FPDF library in `fpdf/` so `fpdf/fpdf.php` is available. Keep its font files and licence. FPDF is not bundled with this UI upgrade.
+    Text-to-PDF/
+    ├── index.php
+    ├── converttopdf.php
+    ├── style.css
+    ├── script.js
+    ├── fpdf/
+    ├── .gitignore
+    └── README.md
 
-```bash
-php -S localhost:8000
-```
+## Local Setup
 
-Open http://localhost:8000. For larger files on localhost, use:
+Clone the repository:
 
-```bash
-php -d upload_max_filesize=10M -d post_max_size=12M -S localhost:8000
-```
+    git clone https://github.com/RoshanKhatiwada/Text-to-PDF.git
 
-## Structure
+Navigate to the project directory:
 
-- `index.php` – upload interface
-- `style.css` – responsive styling
-- `script.js` – text preview, upload and download workflow
-- `converttopdf.php` – validation and FPDF generation
-- `fpdf/` – existing FPDF dependency (not included in upgrade)
+    cd Text-to-PDF
 
-## Limitations
+Ensure PHP and the FPDF library are available.
 
-Supports plain UTF-8 `.txt` files smaller than 10 MB, subject to server limits. FPDF's built-in fonts support ASCII and Windows-1252 characters, not full Unicode; unsupported characters are rejected rather than silently corrupted. The on-screen text preview is illustrative, not an exact PDF rendering. Production deployments need additional resource limits and rate limiting.
+Start the development server:
+
+    php -S localhost:8000
+
+Open http://localhost:8000 in your browser.
+
+## Technical Skills Demonstrated
+
+- Frontend and backend web development
+- PHP file handling
+- Third-party library integration
+- PDF document generation
+- Asynchronous HTTP requests
+- Input validation and error handling
+- Responsive interface design
+- Application deployment
+
+## Future Enhancements
+
+- DOCX to PDF conversion
+- Image to PDF conversion
+- Custom font styles and sizes
+- Adjustable page margins and orientation
+- Multiple file conversion
+- Extended Unicode support
 
 ## Author
 
-Roshan Khatiwada — software development portfolio.
+**Roshan Khatiwada**
+
+
+[GitHub Profile](https://github.com/RoshanKhatiwada)
+
+This project demonstrates practical PHP development, document processing and the modernisation of an existing application with improved functionality and user experience.
