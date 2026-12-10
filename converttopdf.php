@@ -1,6 +1,7 @@
 <?php
 // Keep this file free of whitespace before the opening PHP tag.
-function fail_conversion($message, $code = 400) {
+function fail_conversion($message, $code = 400)
+{
     http_response_code($code);
     header('Content-Type: text/plain; charset=UTF-8');
     header('Cache-Control: no-store');
@@ -49,21 +50,25 @@ $library = __DIR__ . '/fpdf/fpdf.php';
 if (!is_file($library)) fail_conversion('FPDF is missing. Place the original fpdf folder beside index.php.', 500);
 require_once $library;
 
-class PDF extends FPDF {
-    function Footer() {
+class PDF extends FPDF
+{
+    function Footer()
+    {
         $this->SetY(-20);
         $this->SetFont('Arial', 'I', 10);
         $this->SetTextColor(128);
         $this->Cell(0, 10, $this->PageNo(), 0, 0, 'C');
     }
-    function pdfconverter($txt) {
+    function pdfconverter($txt)
+    {
         $this->SetFont('Times', '', 12);
         $this->MultiCell(0, 5, $txt);
         $this->Ln();
         $this->SetFont('Times', 'I', 12);
         $this->Cell(0, 5, '(end of content)');
     }
-    function showpdf($txt) {
+    function showpdf($txt)
+    {
         $this->AddPage();
         $this->pdfconverter($txt);
     }
